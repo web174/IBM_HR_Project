@@ -1,0 +1,87 @@
+=========================================================
+ HR Employee Attrition Analytics – Project Requirements
+=========================================================
+This project performs end-to-end HR analytics using
+real-world IBM employee attrition data.
+It combines data analysis, visualization, and
+predictive modeling with an interactive dashboard
+designed for business decision-makers.
+
+The tools listed below are industry-standard and
+commonly used by senior data analysts and data scientists.
+
+
+
+-----------------------------
+ Core Data Handling
+-----------------------------
+pandas>=1.5.0
+Used for data cleaning, transformation, feature analysis,
+and handling structured HR datasets at scale.
+
+numpy>=1.23.0
+Provides fast numerical computation for statistical analysis
+and machine learning pipelines.
+
+
+-----------------------------
+ Data Visualization (Static)
+-----------------------------
+matplotlib>=3.7.0
+Used for clear, publication-quality charts such as
+attrition trends, age distribution, and department-wise analysis.
+
+seaborn>=0.12.0
+ High-level visualization library built on matplotlib.
+ Enables advanced statistical plots used by analysts
+ to identify hidden patterns in employee behavior.
+
+
+-----------------------------
+ Interactive Dashboards
+-----------------------------
+streamlit>=1.28.0
+ Converts analysis into a professional interactive dashboard.
+ Allows HR managers and executives to explore attrition insights
+ without technical knowledge.
+
+plotly>=5.17.0
+ Used for advanced, interactive, and executive-ready visuals
+ such as attrition by role, income vs attrition, and performance metrics.
+ Commonly preferred by senior analysts for storytelling dashboards.
+
+
+-----------------------------
+ Machine Learning & Analytics
+-----------------------------
+scikit-learn>=1.3.0
+ Implements predictive modeling (Logistic Regression),
+ data scaling, model evaluation, and performance metrics.
+ Helps identify employees at high risk of attrition.
+
+
+ -----------------------------
+ Notebook & Experimentation
+ -----------------------------
+jupyter
+ Enables exploratory data analysis, hypothesis testing,
+ and model experimentation before dashboard deployment.
+
+
+ -----------------------------
+ Project Quality & Stability
+ -----------------------------
+warnings
+ Used to suppress non-critical warnings to maintain
+ clean outputs and professional notebook presentation.
+
+
+ ✔ Real-world HR problem (employee attrition)
+ ✔ Business-oriented insights, not just visuals
+ ✔ Predictive modeling with explainable metrics
+ ✔ Interactive dashboard usable by non-technical users
+ ✔ Clean, modular, and industry-aligned tech stack
+
+# This setup reflects how analytics projects are built
+# in corporate HR analytics and consulting environments.
+=========================================================
